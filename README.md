@@ -99,12 +99,7 @@ security events and developing incident analysis skills.
 
 ---
 
-## 📚 Currently Learning
 
-- Computer networking fundamentals
-- Windows system administration
-- IT troubleshooting and ticket resolution
-- Security monitoring and incident investigation
 
 ---
 
