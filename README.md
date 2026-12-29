@@ -30,35 +30,6 @@ practical IT and cybersecurity skills.
 
 ---
 
-## 🛠️ Technologies & Tools
-
-### Operating Systems
-
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-
-### IT Support & Infrastructure
-
-![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge)
-![GLPI](https://img.shields.io/badge/GLPI-2255A4?style=for-the-badge)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge)
-
-### Networking & Security
-
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
-![Sysmon](https://img.shields.io/badge/Sysmon-005BA1?style=for-the-badge)
-
-### Scripting & Development
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
 ## 🚀 Featured Projects
 
 ### 🖥️ [Enterprise IT Operations & Automation Lab](https://github.com/Tenzin992/it-operations-lab)
@@ -86,6 +57,33 @@ security events and developing incident analysis skills.
 - Security event analysis
 
 [View Project →](https://github.com/Tenzin992/SOC-Alert-Triage-Lab)
+
+## 🛠️ Technologies & Tools
+
+### Operating Systems
+
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+
+### IT Support & Infrastructure
+
+![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge)
+![GLPI](https://img.shields.io/badge/GLPI-2255A4?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge)
+
+### Networking & Security
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
+![Sysmon](https://img.shields.io/badge/Sysmon-005BA1?style=for-the-badge)
+
+### Scripting & Development
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
