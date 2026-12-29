@@ -8,8 +8,7 @@
 📍 San Jose, California
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge)](https://www.linkedin.com/in/tenzin-lekphel-497634225/)
-[![Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=for-the-badge)](https://www.comptia.org/)
-
+[![Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=for-the-badge)](https://cp.certmetrics.com/CompTIA/en/public/verify/credential/a2aeed8c076a46f6b13d21351a06c39d)
 </div>
 
 ---
@@ -94,7 +93,7 @@ security events and developing incident analysis skills.
 
 - CompTIA Security+ (SY0-701)
 - Google Cybersecurity Professional Certificate
-- CodePath Intermediate Cybersecurity
+- CodePath Intermediate Cybersecurity (CYB102) — **Honors, Summer 2026**
 - B.A. Computer Science — UC Santa Cruz
 
 ---
